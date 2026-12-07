@@ -3,13 +3,6 @@ VERSION:2.0
 PRODID:-//UK Top Movie Releases Rolling 12 Months//EN
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
-UID:20250822-1512010@ukmovies
-DTSTART;VALUE=DATE:20250822
-SUMMARY:Parasomnia
-DESCRIPTION:Runtime: 85 minutes\nRating: 0.0\nGenres: Horror\n\nAfter her friend vanishes\, Riley must confront the demon from her night terrors that may have crossed into reality\, while facing her own tragic past.\n\nTrailer: https://www.youtube.com/watch?v=-tYE5KY0dk4
-END:VEVENT
-
-BEGIN:VEVENT
 UID:20261014-1113623@ukmovies
 DTSTART;VALUE=DATE:20261014
 SUMMARY:Carl Sagan: We Are Made of Star Stuff
@@ -17,101 +10,45 @@ DESCRIPTION:Runtime: 99 minutes\nRating: 0.0\nGenres: Documentary\n\nAn intimate
 END:VEVENT
 
 BEGIN:VEVENT
-UID:20261112-1616687@ukmovies
-DTSTART;VALUE=DATE:20261112
-SUMMARY:Never Surrender
-DESCRIPTION:Runtime: 140 minutes\nRating: 6.863\nGenres: Action\, Crime\, Thriller\n\nWhen a deadly gang descends on his remote home\, a guilt-ridden veteran and the estranged grandchildren he barely knows must unite to survive.\n\nTrailer: https://www.youtube.com/watch?v=o0d1IA85D9o
-END:VEVENT
-
-BEGIN:VEVENT
-UID:20261113-656908@ukmovies
-DTSTART;VALUE=DATE:20261113
-SUMMARY:Ramayana: Rise of a Legend
-DESCRIPTION:Runtime: 193 minutes\nRating: 7.449\nGenres: Fantasy\, Action\, Adventure\n\nAn ancient epic follows a young prince and princess whose marriage and subsequent exile mark the beginning of a legendary journey. Their story of love\, duty and destiny sets the stage for greater challenges ahead.\n\nTrailer: https://www.youtube.com/watch?v=AYkPRN874m8
-END:VEVENT
-
-BEGIN:VEVENT
-UID:20261118-1300968@ukmovies
-DTSTART;VALUE=DATE:20261118
-SUMMARY:The Hunger Games: Sunrise on the Reaping
-DESCRIPTION:Runtime: 159 minutes\nRating: 7.643\nGenres: Science Fiction\, Action\, Adventure\n\nReturn to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place\, commencing on the morning of the reaping of the 50th Hunger Games\, also known as the Second Quarter Quell.\n\nTrailer: https://www.youtube.com/watch?v=Dr060OLTodE
-END:VEVENT
-
-BEGIN:VEVENT
-UID:20261118-1551025@ukmovies
-DTSTART;VALUE=DATE:20261118
-SUMMARY:Guarding Stars
-DESCRIPTION:Runtime: 109 minutes\nRating: 6.791\nGenres: Romance\, Comedy\n\nWhen a no-nonsense bodyguard is assigned to protect a charming action star over the holidays\, sparks fly\, secrets unravel\, and Christmas gets a whole lot more complicated.\n\nTrailer: https://www.youtube.com/watch?v=mFvtVPMa5ak
-END:VEVENT
-
-BEGIN:VEVENT
-UID:20261120-1595124@ukmovies
-DTSTART;VALUE=DATE:20261120
-SUMMARY:Steps
-DESCRIPTION:Runtime: 107 minutes\nRating: 7.164\nGenres: Animation\, Family\, Comedy\, Adventure\, Fantasy\n\nAfter being blamed for disrupting the Royal Ball with a stolen magic wand\, a misunderstood stepsister accidentally turns her sister into a frog and must team up with Cinderella and an unlikely ally to save the kingdom and rewrite their fairytale ending.\n\nTrailer: https://www.youtube.com/watch?v=tNV4i3BqUGY
-END:VEVENT
-
-BEGIN:VEVENT
-UID:20261125-1280115@ukmovies
-DTSTART;VALUE=DATE:20261125
-SUMMARY:Way of the Warrior Kid
-DESCRIPTION:Runtime: 107 minutes\nRating: 7.936\nGenres: Drama\n\nJake is an injured Navy SEAL who becomes a mentor for his shy\, struggling nephew Marc. Using the principles of his military training\, Jake teaches Marc how to be a Warrior Kid as he enters high school.\n\nTrailer: https://www.youtube.com/watch?v=R1ECMLrwDYQ
-END:VEVENT
-
-BEGIN:VEVENT
-UID:20261125-1400336@ukmovies
-DTSTART;VALUE=DATE:20261125
-SUMMARY:Focker In-Law
-DESCRIPTION:Runtime: 105 minutes\nRating: 7.2\nGenres: Comedy\, Romance\n\nHenry\, son of Greg and Pam Focker\, aims to marry Olivia\, a strong-willed former hostage negotiator who appears to be his complete mismatch. To Greg's shock\, father-in-law Jack Byrnes takes a liking to Olivia\, and her unprecedented rise into his Circle of Trust sparks chaos in the family before Jack's 80th birthday party.\n\nTrailer: https://www.youtube.com/watch?v=9CKu3WoMYCg
-END:VEVENT
-
-BEGIN:VEVENT
-UID:20261127-1538497@ukmovies
-DTSTART;VALUE=DATE:20261127
-SUMMARY:Hexed
-DESCRIPTION:Runtime: 103 minutes\nRating: 6.5\nGenres: Adventure\, Animation\, Fantasy\, Family\, Comedy\n\nAn impulsive and unconventional teenage girl named Billie discovers secret magical abilities which\, once unleashed\, hurtle her into a spectacle-filled journey out of suburbia and into a vast witch realm called Hexe. Forced to team up with her cautious mother\, Alice\, they uncover family mysteries that could change the world of witches forever.\n\nTrailer: https://www.youtube.com/watch?v=9ke5KSOUl-U
-END:VEVENT
-
-BEGIN:VEVENT
-UID:20261127-1480665@ukmovies
-DTSTART;VALUE=DATE:20261127
-SUMMARY:The Hunchback\, Soul of Paris
-DESCRIPTION:Runtime: 106 minutes\nRating: 6.588\nGenres: Drama\n\nParis\, 1830. As cholera threatens to ravage the city\, a hunchback hunted for medical experiments is caught between political turmoil and impossible love.\n\nTrailer: https://www.youtube.com/watch?v=eBfPTW1YaAQ
-END:VEVENT
-
-BEGIN:VEVENT
-UID:20261127-1562642@ukmovies
-DTSTART;VALUE=DATE:20261127
-SUMMARY:Ghost Soldier
-DESCRIPTION:Runtime: 90 minutes\nRating: 8.65\nGenres: Action\, Thriller\n\nHenry “Fitz” Fitzgerald has spent years living quietly off the grid\, hiding from a past few people know anything about. But when a powerful foreign corporation moves into his hometown to seize his neighbors’ land for a massive payday\, Fitz is forced to reveal who he really is: a former Special Forces soldier and advanced weapons developer. Armed with experimental technology\, lethal combat skills\, and an unwavering code of justice\, Fitz wages a one-man war against an enemy that never saw him coming.\n\nTrailer: https://www.youtube.com/watch?v=UKaWzMf9Ybc
-END:VEVENT
-
-BEGIN:VEVENT
 UID:20261202-1137888@ukmovies
 DTSTART;VALUE=DATE:20261202
 SUMMARY:The Man with the Bag
-DESCRIPTION:Runtime: 113 minutes\nRating: 3.0\nGenres: Fantasy\, Comedy\, Family\, Action\n\nAfter Santa’s magic bag is stolen\, he turns to his naughty list to find Vance\, a thief\, to help him get it back. Along with his daughter\, Santa\, and a group of misfits\, Vance will have to pull off the greatest heist of his life to save Christmas.\n\nTrailer: https://www.youtube.com/watch?v=PEVkJHLq4rQ
+DESCRIPTION:Runtime: 114 minutes\nRating: 6.5\nGenres: Family\, Comedy\, Action\, Fantasy\n\nWhen Santa's iconic red bag is stolen by a rogue elf with a grudge\, Christmas is suddenly at risk. With his biggest night of the year fast-approaching\, Santa recruits a thief from his 'Naughty List' who quickly assembles a crew of criminally skilled misfits - with a little help from elves and reindeer - to pull off the most unexpected heist of their lives.\n\nTrailer: https://www.youtube.com/watch?v=PEVkJHLq4rQ
+END:VEVENT
+
+BEGIN:VEVENT
+UID:20261202-1588626@ukmovies
+DTSTART;VALUE=DATE:20261202
+SUMMARY:In a Holidaze
+DESCRIPTION:Runtime: 107 minutes\nRating: 6.5\nGenres: Romance\, Comedy\, Fantasy\n\nCaught in a Christmas time loop\, Mae must keep reliving her family vacation and confess to her lifelong crush to find the future she truly wants.\n\nTrailer: https://www.youtube.com/watch?v=5f1H5Rk9l4o
+END:VEVENT
+
+BEGIN:VEVENT
+UID:20261203-1301248@ukmovies
+DTSTART;VALUE=DATE:20261203
+SUMMARY:Between 2 Families
+DESCRIPTION:Runtime: 137 minutes\nRating: 8.0\nGenres: Comedy\n\nTwo families who first crossed paths amid the chaos of a wedding years ago find themselves caught up in chaos once again.\n\nTrailer: 
+END:VEVENT
+
+BEGIN:VEVENT
+UID:20261204-1379537@ukmovies
+DTSTART;VALUE=DATE:20261204
+SUMMARY:The Gallerist
+DESCRIPTION:Runtime: 89 minutes\nRating: 6.295\nGenres: Comedy\, Drama\n\nDesperate to save her career\, an opportunistic gallerist passes off a corpse as art at Art Basel Miami\, drawing the attention of influencers and police.\n\nTrailer: https://www.youtube.com/watch?v=2ZW9QDB_PHA
 END:VEVENT
 
 BEGIN:VEVENT
 UID:20261204-1078446@ukmovies
 DTSTART;VALUE=DATE:20261204
 SUMMARY:Violent Night 2
-DESCRIPTION:Runtime: 110 minutes\nRating: 5.8\nGenres: Action\, Comedy\n\nWhen Santa forgets the true meaning of Christmas\, he finds himself in the heart of a lively mall community in desperate need of his help. Sapped of his magic\, he’ll need another way to take on the goons threatening the mall\, and time is running out. Santa has to rediscover his faith in goodness and call in some last-minute reinforcements from the one person no baddie wants to tangle with: Mrs. Claus.\n\nTrailer: https://www.youtube.com/watch?v=FmM2giDwLAE
+DESCRIPTION:Runtime: 110 minutes\nRating: 6.745\nGenres: Action\, Comedy\n\nWhen Santa forgets the true meaning of Christmas\, he finds himself in the heart of a lively mall community in desperate need of his help. Sapped of his magic\, he’ll need another way to take on the goons threatening the mall\, and time is running out. Santa has to rediscover his faith in goodness and call in some last-minute reinforcements from the one person no baddie wants to tangle with: Mrs. Claus.\n\nTrailer: https://www.youtube.com/watch?v=FmM2giDwLAE
 END:VEVENT
 
 BEGIN:VEVENT
-UID:20261204-1301248@ukmovies
+UID:20261204-940009@ukmovies
 DTSTART;VALUE=DATE:20261204
-SUMMARY:2 Aile Arasında
-DESCRIPTION:Runtime: 0 minutes\nRating: 0.0\nGenres: Comedy\n\nTwo families who first crossed paths amid the chaos of a wedding years ago find themselves caught up in chaos once again.\n\nTrailer: 
-END:VEVENT
-
-BEGIN:VEVENT
-UID:20261204-1452168@ukmovies
-DTSTART;VALUE=DATE:20261204
-SUMMARY:Behemoth!
-DESCRIPTION:Runtime: 127 minutes\nRating: 0.0\nGenres: Music\, Drama\n\nGifted cellist Alex Serian returns home to Los Angeles after 20 years on the road. Music\, which has been the constant\, all-consuming river of his life\, begins to carry Alex on an adventure that will change him forever.\n\nTrailer: https://www.youtube.com/watch?v=I6tMFYT9s7E
+SUMMARY:Ray Gunn
+DESCRIPTION:Runtime: 120 minutes\nRating: 9.2\nGenres: Animation\, Science Fiction\, Crime\, Mystery\n\nIn Metropia\, a gigantic city in an alternate future as seen from 1939\, private eye Raymond Gunn is drawn into a case involving aliens\, murder and a multimedia star named Venus Nova.\n\nTrailer: https://www.youtube.com/watch?v=oAmCTknTA6I
 END:VEVENT
 
 BEGIN:VEVENT
@@ -122,52 +59,38 @@ DESCRIPTION:Runtime: 0 minutes\nRating: 0.0\nGenres: Comedy\n\nNurullah’s coff
 END:VEVENT
 
 BEGIN:VEVENT
-UID:20261216-1003596@ukmovies
-DTSTART;VALUE=DATE:20261216
-SUMMARY:Avengers: Doomsday
-DESCRIPTION:Runtime: 151 minutes\nRating: 0.0\nGenres: Science Fiction\, Action\, Adventure\n\nBeloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.\n\nTrailer: https://www.youtube.com/watch?v=Wb8Tq_HD4E8
+UID:20261215-1170608@ukmovies
+DTSTART;VALUE=DATE:20261215
+SUMMARY:Dune: Part Three
+DESCRIPTION:Runtime: 151 minutes\nRating: 0.0\nGenres: Science Fiction\, Adventure\n\nNearly two decades after he seized control of the Imperium\, Paul Atreides is now a ruthless Emperor\, and must face the consequences of his reign as old allies return\, terrifying new threats emerge\, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love\, Paul is drawn into a sweeping conspiracy\, with Chani at the heart of its unfolding mystery. As enemies close in\, Paul must confront the true cost of power and the fate of those he loves the most.\n\nTrailer: https://www.youtube.com/watch?v=uJqaGLmZpGo
 END:VEVENT
 
 BEGIN:VEVENT
-UID:20261218-1170608@ukmovies
-DTSTART;VALUE=DATE:20261218
-SUMMARY:Dune: Part Three
-DESCRIPTION:Runtime: 150 minutes\nRating: 0.0\nGenres: Science Fiction\, Adventure\n\nNearly two decades after he seized control of the Imperium\, Paul Atreides is now a ruthless Emperor\, and must face the consequences of his reign as old allies return\, terrifying new threats emerge\, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love\, Paul is drawn into a sweeping conspiracy\, with Chani at the heart of its unfolding mystery. As enemies close in\, Paul must confront the true cost of power and the fate of those he loves the most.\n\nTrailer: https://www.youtube.com/watch?v=uJqaGLmZpGo
+UID:20261216-1003596@ukmovies
+DTSTART;VALUE=DATE:20261216
+SUMMARY:Avengers: Doomsday
+DESCRIPTION:Runtime: 152 minutes\nRating: 0.0\nGenres: Science Fiction\, Action\, Adventure\n\nBeloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.\n\nTrailer: https://www.youtube.com/watch?v=Wb8Tq_HD4E8
 END:VEVENT
 
 BEGIN:VEVENT
 UID:20261223-1260649@ukmovies
 DTSTART;VALUE=DATE:20261223
 SUMMARY:Jumanji: Open World
-DESCRIPTION:Runtime: 0 minutes\nRating: 0.0\nGenres: Adventure\, Comedy\, Fantasy\n\nOur heroes have escaped the ever-changing jungles of Jumanji before\, but this time the game comes to us—as Jumanji breaks free of its console\, unleashing its chaos into our world.\n\nTrailer: https://www.youtube.com/watch?v=nIw1O3zvOfE
+DESCRIPTION:Runtime: 121 minutes\nRating: 0.0\nGenres: Adventure\, Comedy\, Fantasy\n\nOur heroes have escaped the ever-changing jungles of Jumanji before\, but this time\, the game comes home—as Jumanji breaks free of its console\, unleashing its chaos into our world.\n\nTrailer: https://www.youtube.com/watch?v=nIw1O3zvOfE
 END:VEVENT
 
 BEGIN:VEVENT
-UID:20261223-1300926@ukmovies
-DTSTART;VALUE=DATE:20261223
-SUMMARY:The Angry Birds Movie 3
-DESCRIPTION:Runtime: 96 minutes\nRating: 0.0\nGenres: Adventure\, Animation\, Comedy\, Family\n\nRed faces his greatest challenge yet—surviving fatherhood… while saving the world.\n\nTrailer: https://www.youtube.com/watch?v=FjYzudbOzlY
-END:VEVENT
-
-BEGIN:VEVENT
-UID:20270101-1421903@ukmovies
+UID:20270101-1557738@ukmovies
 DTSTART;VALUE=DATE:20270101
-SUMMARY:Werwulf
-DESCRIPTION:Runtime: 120 minutes\nRating: 0.0\nGenres: Horror\n\nA harrowing tale of devotion\, damnation and the devil within.\n\nTrailer: https://www.youtube.com/watch?v=CL1EFACsWag
-END:VEVENT
-
-BEGIN:VEVENT
-UID:20270113-1124006@ukmovies
-DTSTART;VALUE=DATE:20270113
-SUMMARY:Lords of War
-DESCRIPTION:Runtime: 0 minutes\nRating: 0.0\nGenres: Crime\, Thriller\, Drama\n\nYuri Orlov\, the world's most famous arms dealer\, discovers that he has a son\, Anton who is trying to outdo his father by raising an army of mercenaries to fight in America's Middle Eastern conflicts\, triggering a father-son rivalry.\n\nTrailer: 
+SUMMARY:'The Wokinator'
+DESCRIPTION:Runtime: 0 minutes\nRating: 0.0\nGenres: \n\nWorking title. Sci-Fi action film by Kirsten Paltzat.\n\nTrailer: 
 END:VEVENT
 
 BEGIN:VEVENT
 UID:20270115-1440769@ukmovies
 DTSTART;VALUE=DATE:20270115
 SUMMARY:The Beekeeper 2
-DESCRIPTION:Runtime: 0 minutes\nRating: 0.0\nGenres: Action\, Crime\, Thriller\n\nPulled back into the fight when the Beekeeper organization goes rogue and sets its sights on controlling the government\, Clay must take on the very group that made him.\n\nTrailer: https://www.youtube.com/watch?v=5HK3wimDxBI
+DESCRIPTION:Runtime: 116 minutes\nRating: 0.0\nGenres: Action\, Crime\, Thriller\n\nPulled back into the fight when the Beekeeper organization goes rogue and sets its sights on controlling the government\, Clay must take on the very group that made him.\n\nTrailer: https://www.youtube.com/watch?v=5HK3wimDxBI
 END:VEVENT
 
 BEGIN:VEVENT
@@ -181,28 +104,21 @@ BEGIN:VEVENT
 UID:20270121-1268053@ukmovies
 DTSTART;VALUE=DATE:20270121
 SUMMARY:Winnie-the-Pooh: Blood and Honey - The Lost Years
-DESCRIPTION:Runtime: 85 minutes\nRating: 0.0\nGenres: Horror\n\nFifteen years after Pooh\, Tigger\, and Rabbit are captured and turned into attractions for the sinister Woozles Circus\, orphaned teenager Momo Milne begins searching for her missing mother. Following a clue linking her mother’s disappearance to the circus\, Momo and her best friend Billie take jobs inside the bizarre traveling show to uncover the truth.  Behind the bright lights and carnival magic\, they discover a nightmare: the circus hides monstrous half-human creatures\, violent secrets\, and a trail of missing victims. As Pooh and the others struggle under cruel captivity\, their bloodthirsty instincts begin to resurface\, turning the carnival into a slaughterhouse.  Trapped inside a deadly world of twisted fairy tales and brutal horrors\, Momo must unravel the connection between her mother and the circus before she and Billie become the next victims of the Woozles’ terrifying show.\n\nTrailer: https://www.youtube.com/watch?v=swcW56xOU3o
-END:VEVENT
-
-BEGIN:VEVENT
-UID:20270121-1115030@ukmovies
-DTSTART;VALUE=DATE:20270121
-SUMMARY:Animal Friends
-DESCRIPTION:Runtime: 0 minutes\nRating: 0.0\nGenres: Comedy\, Adventure\, Animation\n\nTwo fugitive animals embark on an adventure across America to find the ranch that was once their home\, healing their friendship while pursued by an equally 'odd-couple' DEA agent and Fish and Wildlife ranger with something to prove. As their journey becomes a desperate race to evade capture\, the dysfunctional besties must learn to trust in the only family they have left - each other\n\nTrailer: 
+DESCRIPTION:Runtime: 85 minutes\nRating: 0.0\nGenres: Horror\n\nFifteen years after Pooh\, Tigger\, and Rabbit are captured and turned into attractions for the sinister Woozles Circus\, orphaned teenager Momo Milne begins searching for her missing mother. Following a clue linking her mother’s disappearance to the circus\, Momo and her best friend Billie take jobs inside the bizarre traveling show to uncover the truth.  Behind the bright lights and carnival magic\, they discover a nightmare: the circus hides monstrous half-human creatures\, violent secrets\, and a trail of missing victims. As Pooh and the others struggle under cruel captivity\, their bloodthirsty instincts begin to resurface\, turning the carnival into a slaughterhouse.  Trapped inside a deadly world of twisted fairy tales and brutal horrors\, Momo must unravel the connection between her mother and the circus before she and Billie become the next victims of the Woozles’ terrifying show.\n\nTrailer: https://www.youtube.com/watch?v=VpayIL-9kg4
 END:VEVENT
 
 BEGIN:VEVENT
 UID:20270122-621304@ukmovies
 DTSTART;VALUE=DATE:20270122
 SUMMARY:Children of Blood and Bone
-DESCRIPTION:Runtime: 146 minutes\nRating: 0.0\nGenres: Fantasy\, Adventure\n\nIn the world of Orïsha\, a young woman goes on a quest to reclaim the magic that was violently stolen from her people. She and her brother ally with the daughter and son of the king to fight back against his brutal rule.\n\nTrailer: https://www.youtube.com/watch?v=a20LtkPALYM
+DESCRIPTION:Runtime: 146 minutes\nRating: 0.0\nGenres: Fantasy\, Adventure\, Action\n\nIn the world of Orïsha\, a young woman goes on a quest to reclaim the magic that was violently stolen from her people. She and her brother ally with the daughter and son of the king to fight back against his brutal rule.\n\nTrailer: https://www.youtube.com/watch?v=a20LtkPALYM
 END:VEVENT
 
 BEGIN:VEVENT
 UID:20270122-1520592@ukmovies
 DTSTART;VALUE=DATE:20270122
 SUMMARY:River
-DESCRIPTION:Runtime: 92 minutes\nRating: 0.0\nGenres: Horror\, Thriller\n\nAfter the death of their father\, three siblings take a boat trip to spread their dad's ashes. However\, they discover they have inadvertently stumbled onto the hunting grounds of a strange pair of masked killers\, and must fight for their lives on a busted motorboat.\n\nTrailer: https://www.youtube.com/watch?v=ox8lEnsxDag
+DESCRIPTION:Runtime: 93 minutes\nRating: 0.0\nGenres: Horror\, Thriller\n\nAfter the death of their father\, three siblings take a boat trip to spread their dad's ashes. However\, they discover they have inadvertently stumbled onto the hunting grounds of a strange pair of masked killers\, and must fight for their lives on a busted motorboat.\n\nTrailer: https://www.youtube.com/watch?v=KsIH4VIRoB4
 END:VEVENT
 
 BEGIN:VEVENT
@@ -213,17 +129,17 @@ DESCRIPTION:Runtime: 0 minutes\nRating: 0.0\nGenres: Drama\, Romance\n\nThe conc
 END:VEVENT
 
 BEGIN:VEVENT
-UID:20270128-1340208@ukmovies
+UID:20270128-1485292@ukmovies
 DTSTART;VALUE=DATE:20270128
-SUMMARY:Karōshi
-DESCRIPTION:Runtime: 0 minutes\nRating: 0.0\nGenres: Action\, Thriller\n\nIn a near-future Manhattan corporate loyalty and cultural tradition have reshaped everyday life. When a mysterious outsider infiltrates a powerful company after a worker's death\, he exposes the violent system hidden beneath its polished surface.\n\nTrailer: https://www.youtube.com/watch?v=jQHoAsDcjVU
+SUMMARY:Fleetwood Mac: The Chain
+DESCRIPTION:Runtime: 138 minutes\nRating: 0.0\nGenres: Documentary\, Music\n\nFleetwood Mac reflects on their fortuitous meeting in 1974 and the uncompromising 50-plus-year history that’s followed\, from their record-breaking recordings and tours — including never-before-seen footage\, exclusive new interviews\, and archival interviews — through to today. Explore how the band's trials and tribulations\, personal resilience\, and musical dexterity combined to create songs that have not only stood the test of time but are considered masterpieces.\n\nTrailer: 
 END:VEVENT
 
 BEGIN:VEVENT
-UID:20270204-1480503@ukmovies
-DTSTART;VALUE=DATE:20270204
-SUMMARY:CoComelon: The Movie
-DESCRIPTION:Runtime: 0 minutes\nRating: 0.0\nGenres: Animation\, Family\, Adventure\, Fantasy\, Comedy\n\nJJ embarks on the biggest adventure of his life: Kindergarten. But when\, on his first day at school\, JJ discovers that his beloved stuffed bear Boba has gone missing\, JJ and his friends Cody\, CeCe and Nina will begin a quest that will transport them into a magical land ruled by Princess Harmony\, who has created a world with one rule: No singing.\n\nTrailer: https://www.youtube.com/watch?v=JciwN7x6mB8
+UID:20270129-1442761@ukmovies
+DTSTART;VALUE=DATE:20270129
+SUMMARY:Slayground
+DESCRIPTION:Runtime: 90 minutes\nRating: 0.0\nGenres: Action\, Horror\, Thriller\, Crime\n\nScare-actor 'Metal Mike' Graves wakes up in a haunted attraction surrounded by the dead bodies of his co-workers with no memory of how they got there. As a state-wide manhunt closes in\, he races to uncover the truth — even if the trail leads straight back to himself.\n\nTrailer: 
 END:VEVENT
 
 BEGIN:VEVENT
@@ -248,10 +164,10 @@ DESCRIPTION:Runtime: 0 minutes\nRating: 0.0\nGenres: Comedy\, Western\, Romance\
 END:VEVENT
 
 BEGIN:VEVENT
-UID:20270205-1440157@ukmovies
+UID:20270205-1788922@ukmovies
 DTSTART;VALUE=DATE:20270205
-SUMMARY:My Duchess
-DESCRIPTION:Runtime: 95 minutes\nRating: 0.0\nGenres: Drama\n\nTelling the story of the final years of the woman who married King Edward VIII and broke up the monarchy.\n\nTrailer: 
+SUMMARY:Les Chrysalides
+DESCRIPTION:Runtime: 101 minutes\nRating: 0.0\nGenres: Documentary\n\nOver the course of ten years of filming and exploring as many countries\, six teenagers grow up\, travel\, and bear witness to their own transformations.\n\nTrailer: 
 END:VEVENT
 
 BEGIN:VEVENT
@@ -262,6 +178,13 @@ DESCRIPTION:Runtime: 0 minutes\nRating: 0.0\nGenres: Science Fiction\, Action\, 
 END:VEVENT
 
 BEGIN:VEVENT
+UID:20270211-1290000@ukmovies
+DTSTART;VALUE=DATE:20270211
+SUMMARY:Wife & Dog
+DESCRIPTION:Runtime: 0 minutes\nRating: 0.0\nGenres: Drama\, Thriller\n\nThe relentless greed of the Fairbank family and their associates fuels betrayal and murder in the battle for succession.\n\nTrailer: https://www.youtube.com/watch?v=qfoQF9k9HQQ
+END:VEVENT
+
+BEGIN:VEVENT
 UID:20270212-1147572@ukmovies
 DTSTART;VALUE=DATE:20270212
 SUMMARY:Narnia: The Magician's Nephew
@@ -269,17 +192,24 @@ DESCRIPTION:Runtime: 0 minutes\nRating: 0.0\nGenres: Fantasy\, Adventure\, Famil
 END:VEVENT
 
 BEGIN:VEVENT
-UID:20270217-1290000@ukmovies
-DTSTART;VALUE=DATE:20270217
-SUMMARY:Wife & Dog
-DESCRIPTION:Runtime: 0 minutes\nRating: 0.0\nGenres: Drama\, Thriller\n\nThe relentless greed of the Fairbank family and their associates fuels betrayal and murder in the battle for succession.\n\nTrailer: 
+UID:20270212-1514328@ukmovies
+DTSTART;VALUE=DATE:20270212
+SUMMARY:Wishful Thinking
+DESCRIPTION:Runtime: 105 minutes\nRating: 0.0\nGenres: Romance\, Comedy\, Science Fiction\n\nJulia\, an ambitious game designer\, and Charlie\, a struggling musician\, are at a loss for how to repair their volatile relationship. After attending a couples-therapy seminar run by mysterious twin healers\, they find that the ups-and-downs of their relationship have supernatural effects on the world around them. With earthquakes\, the stock market\, and entire nations at risk\, Charlie and Julia must confront whether their passionate love can survive amidst so much chaos.\n\nTrailer: 
 END:VEVENT
 
 BEGIN:VEVENT
-UID:20270219-1472837@ukmovies
-DTSTART;VALUE=DATE:20270219
-SUMMARY:The Mark
-DESCRIPTION:Runtime: 0 minutes\nRating: 0.0\nGenres: Action\, Thriller\n\nWhen Eden\, an enigmatic spy on a covert and dangerous mission\, pulls single father Ben Dawson into her world of high-stakes espionage\, his life is turned upside down. Mistaken for the world's deadliest assassin\, Ben becomes the perfect decoy for Eden.\n\nTrailer: https://www.youtube.com/watch?v=0Zi8s_ov5Ck
+UID:20270212-1480503@ukmovies
+DTSTART;VALUE=DATE:20270212
+SUMMARY:CoComelon: The Movie
+DESCRIPTION:Runtime: 0 minutes\nRating: 0.0\nGenres: Animation\, Family\, Adventure\, Fantasy\, Comedy\n\nJJ embarks on the biggest adventure of his life: Kindergarten. But when\, on his first day at school\, JJ discovers that his beloved stuffed bear Boba has gone missing\, JJ and his friends Cody\, CeCe and Nina will begin a quest that will transport them into a magical land ruled by Princess Harmony\, who has created a world with one rule: No singing.\n\nTrailer: https://www.youtube.com/watch?v=JciwN7x6mB8
+END:VEVENT
+
+BEGIN:VEVENT
+UID:20270212-1825580@ukmovies
+DTSTART;VALUE=DATE:20270212
+SUMMARY:Looking for Michael
+DESCRIPTION:Runtime: 101 minutes\nRating: 0.0\nGenres: Drama\, Comedy\, Music\n\nLooking for Michael tells the story of Sonia\, a young woman diagnosed with Parkinson's disease. Instead of giving in to fear and sadness\, she decides to live life differently. With the support of her music therapy group\, whose members also live with the disease\, and their teacher Pedro\, Sonia sets out on a journey to meet Michael J. Fox\, one of the best-known people living with Parkinson's.\n\nTrailer: 
 END:VEVENT
 
 BEGIN:VEVENT
@@ -290,8 +220,8 @@ DESCRIPTION:Runtime: 0 minutes\nRating: 0.0\nGenres: Music\, Comedy\n\nLizzy Lee
 END:VEVENT
 
 BEGIN:VEVENT
-UID:20270303-1497464@ukmovies
-DTSTART;VALUE=DATE:20270303
+UID:20270305-1497464@ukmovies
+DTSTART;VALUE=DATE:20270305
 SUMMARY:Gatto
 DESCRIPTION:Runtime: 0 minutes\nRating: 0.0\nGenres: Animation\, Comedy\, Crime\, Family\n\nAfter years of maneuvering the canal-ridden\, superstitious city of Venice\, Italy\, a scrappy black cat named Nero begins to question whether he’s lived the right lives. Indebted to Rocco\, a ruthless local feline mob boss\, Nero finds himself in a quandary and is forced to forge a truly unexpected friendship that may finally lead him to his purpose—unless Venice gets the better of him first.\n\nTrailer: https://www.youtube.com/watch?v=fq7Q-dtIZeM
 END:VEVENT
@@ -307,7 +237,14 @@ BEGIN:VEVENT
 UID:20270308-1401586@ukmovies
 DTSTART;VALUE=DATE:20270308
 SUMMARY:Sonic the Hedgehog 4
-DESCRIPTION:Runtime: 0 minutes\nRating: 0.0\nGenres: Comedy\, Action\, Family\, Science Fiction\n\nThe fourth installment in the Sonic the Hedgehog film franchise. Plot TBA.\n\nTrailer: 
+DESCRIPTION:Runtime: 120 minutes\nRating: 0.0\nGenres: Comedy\, Action\, Family\, Science Fiction\n\nFrom a parallel universe where Eggman has won and rules the entire world in Tel Aviv\, 2099\, alongside his best friend Zavok\, in a post-apocalyptic future\, Amy travels back to the present\, where Sonic\, Tails\, and Knuckles are\, to help them on a mission to travel through time\, destroy the Deadly Six\, and collect the Time Stones before the dangerous post-apocalyptic future timeline becomes reality.\n\nTrailer: 
+END:VEVENT
+
+BEGIN:VEVENT
+UID:20270310-1487395@ukmovies
+DTSTART;VALUE=DATE:20270310
+SUMMARY:The Chosen Crucifixion
+DESCRIPTION:Runtime: 0 minutes\nRating: 0.0\nGenres: Drama\n\nThis was always the plan: by sundown\, Jesus will be dead. Yet He stays resolute\, meeting His loved ones' grief with conviction and His captors' cruelty with forgiveness. Then\, at the foot of the cross\, friend and foe alike face a moment that will change them forever.\n\nTrailer: https://www.youtube.com/watch?v=yWpmfOdYNDE
 END:VEVENT
 
 BEGIN:VEVENT
@@ -318,24 +255,17 @@ DESCRIPTION:Runtime: 0 minutes\nRating: 0.0\nGenres: Horror\n\nThirteen years ag
 END:VEVENT
 
 BEGIN:VEVENT
+UID:20270315-1659444@ukmovies
+DTSTART;VALUE=DATE:20270315
+SUMMARY:Homicide involontaire
+DESCRIPTION:Runtime: 0 minutes\nRating: 0.0\nGenres: Drama\n\nA young photographer must live with the consequences of a murder he unintentionally committed. This act haunts him and disrupts his relationship with his girlfriend.\n\nTrailer: 
+END:VEVENT
+
+BEGIN:VEVENT
 UID:20270317-458896@ukmovies
 DTSTART;VALUE=DATE:20270317
 SUMMARY:The Nightingale
 DESCRIPTION:Runtime: 0 minutes\nRating: 0.0\nGenres: Drama\n\nTwo sisters are forced to embark on separate courageous\, dangerous paths in a fight for survival and freedom during World War II.\n\nTrailer: https://www.youtube.com/watch?v=gNHr2-JjKRM
-END:VEVENT
-
-BEGIN:VEVENT
-UID:20270319-347196@ukmovies
-DTSTART;VALUE=DATE:20270319
-SUMMARY:Wolf Creek: Legacy
-DESCRIPTION:Runtime: 0 minutes\nRating: 0.0\nGenres: Horror\, Thriller\n\nA family of American tourists wander innocently into Taylor's hunting grounds. When the parents sacrifice themselves to save their children\, the kids find themselves alone\, lost and hunted in the vast Australian wilderness.\n\nTrailer: 
-END:VEVENT
-
-BEGIN:VEVENT
-UID:20270325-1139422@ukmovies
-DTSTART;VALUE=DATE:20270325
-SUMMARY:The Riders
-DESCRIPTION:Runtime: 0 minutes\nRating: 0.0\nGenres: Drama\, Mystery\, Thriller\n\nFred Scully is a family man who has bought a farmhouse in Ireland and is renovating it while his wife Jennifer and their 7-year-old daughter Billie are on a trip to their homeland in Australia. After his wife disappears during the trip\, Fred and his traumatized daughter must travel across Europe searching for answers.\n\nTrailer: 
 END:VEVENT
 
 BEGIN:VEVENT
@@ -346,24 +276,24 @@ DESCRIPTION:Runtime: 0 minutes\nRating: 0.0\nGenres: Science Fiction\, Action\, 
 END:VEVENT
 
 BEGIN:VEVENT
-UID:20270326-1266643@ukmovies
-DTSTART;VALUE=DATE:20270326
-SUMMARY:Day Drinker
-DESCRIPTION:Runtime: 0 minutes\nRating: 0.0\nGenres: Action\, Thriller\n\nA private-yacht bartender encounters a mysterious\, onboard guest. They soon find themselves entangled with a criminal figure and connected in ways no one saw coming.\n\nTrailer: 
+UID:20270331-1290379@ukmovies
+DTSTART;VALUE=DATE:20270331
+SUMMARY:Road House 2
+DESCRIPTION:Runtime: 0 minutes\nRating: 0.0\nGenres: Action\n\nWhen a former lover's desperate plea sends him across the globe to track down his former mentor — her father — Dalton is pulled into a lethal underground tournament where the only rule is survival.\n\nTrailer: 
 END:VEVENT
 
 BEGIN:VEVENT
-UID:20270407-920708@ukmovies
-DTSTART;VALUE=DATE:20270407
-SUMMARY:Vāranāsi
-DESCRIPTION:Runtime: 0 minutes\nRating: 0.0\nGenres: Adventure\, Action\, Fantasy\n\nFollows Rudhra's perilous adventures as ancient Varanasi stands on the brink of catastrophe from a looming asteroid in 2027 CE\, unfolding across multiple timelines and distant continents.\n\nTrailer: https://www.youtube.com/watch?v=odDvRxuP2wQ
+UID:20270402-1573054@ukmovies
+DTSTART;VALUE=DATE:20270402
+SUMMARY:Play House
+DESCRIPTION:Runtime: 85 minutes\nRating: 0.0\nGenres: Horror\n\nWhile renovating a dilapidated house to win back his ex\, a man discovers VHS tapes of an unaired children’s show that begins to invade his life and threaten his chance at reconciliation.\n\nTrailer: https://www.youtube.com/watch?v=LSbb6I2b8RA
 END:VEVENT
 
 BEGIN:VEVENT
 UID:20270408-1397972@ukmovies
 DTSTART;VALUE=DATE:20270408
 SUMMARY:Panic Carefully
-DESCRIPTION:Runtime: 0 minutes\nRating: 0.0\nGenres: Thriller\, Drama\n\nDescribed as a paranoid thriller about a hunt for a cyber-terrorist in the vein of Mr. Robot and The Silence of the Lambs.\n\nTrailer: 
+DESCRIPTION:Runtime: 0 minutes\nRating: 0.0\nGenres: Crime\, Thriller\n\nPlot TBA.\n\nTrailer: https://www.youtube.com/watch?v=sjLK-uc_axg
 END:VEVENT
 
 BEGIN:VEVENT
@@ -374,17 +304,17 @@ DESCRIPTION:Runtime: 0 minutes\nRating: 0.0\nGenres: Action\, Adventure\, Thrill
 END:VEVENT
 
 BEGIN:VEVENT
-UID:20270415-1280095@ukmovies
-DTSTART;VALUE=DATE:20270415
-SUMMARY:Satan's Slaves 3: Origin
-DESCRIPTION:Runtime: 0 minutes\nRating: 0.0\nGenres: Horror\, Mystery\n\nA prequel tracing a demonic pact to its origins\, beginning with an outbreak of mass hysteria in 16th-century Strasbourg\, Holy Roman Empire\, then moving to a haunted lighthouse on Java's southern coast in the 17th century.\n\nTrailer: 
+UID:20270414-1536163@ukmovies
+DTSTART;VALUE=DATE:20270414
+SUMMARY:Up Against It
+DESCRIPTION:Runtime: 122 minutes\nRating: 0.0\nGenres: Comedy\, Drama\, Romance\n\nÁlvaro and his ex-wife Saffron attempt to set aside the drama of their messy divorce for the sake of their daughter Rose.\n\nTrailer: 
 END:VEVENT
 
 BEGIN:VEVENT
 UID:20270416-1828176@ukmovies
 DTSTART;VALUE=DATE:20270416
 SUMMARY:Detective Conan: The Two Great Detectives
-DESCRIPTION:Runtime: 0 minutes\nRating: 0.0\nGenres: Animation\, Mystery\, Crime\, Romance\n\nComing in April 2027\n\nTrailer: 
+DESCRIPTION:Runtime: 0 minutes\nRating: 0.0\nGenres: Animation\, Mystery\, Crime\, Romance\n\nThe 30th installment in the Detective Conan film series. Plot TBA.\n\nTrailer: 
 END:VEVENT
 
 BEGIN:VEVENT
@@ -395,17 +325,17 @@ DESCRIPTION:Runtime: 0 minutes\nRating: 0.0\nGenres: Comedy\, Science Fiction\, 
 END:VEVENT
 
 BEGIN:VEVENT
-UID:20270423-1437882@ukmovies
-DTSTART;VALUE=DATE:20270423
-SUMMARY:A Place in Hell
-DESCRIPTION:Runtime: 110 minutes\nRating: 0.0\nGenres: Drama\, Thriller\n\nA top criminal defense attorney\, known for representing unlikeable clients in high-profile cases\, is a relentless workhorse at her firm and fully expects to be named partner. When another attorney joins the firm\, her job is put to the test and makes her question just how far she’ll go to protect it.\n\nTrailer: 
-END:VEVENT
-
-BEGIN:VEVENT
 UID:20270423-1382802@ukmovies
 DTSTART;VALUE=DATE:20270423
 SUMMARY:Family Movie
 DESCRIPTION:Runtime: 81 minutes\nRating: 0.0\nGenres: Horror\, Comedy\n\nThe Smiths have gathered once again on their quaint family farm to make the latest in a string of low-budget horror movies. No\, the movies aren't particularly 'successful.' Some might even call them 'bad.' But at least the family is together\, and that's what matters to Jack and Ellen. Their adult children\, on the other hand - Trent and Ula - are working up the courage to leave this particular family tradition behind. Simmering family dysfunction turns to pure chaos when a real dead body shows up on set. Can they come together to keep the movie on track\, or will this be the Smith family's final act?\n\nTrailer: 
+END:VEVENT
+
+BEGIN:VEVENT
+UID:20270423-1437882@ukmovies
+DTSTART;VALUE=DATE:20270423
+SUMMARY:A Place in Hell
+DESCRIPTION:Runtime: 110 minutes\nRating: 0.0\nGenres: Drama\, Thriller\n\nA top criminal defense attorney\, known for representing unlikeable clients in high-profile cases\, is a relentless workhorse at her firm and fully expects to be named partner. When another attorney joins the firm\, her job is put to the test and makes her question just how far she’ll go to protect it.\n\nTrailer: 
 END:VEVENT
 
 BEGIN:VEVENT
@@ -427,6 +357,13 @@ UID:20270503-1363685@ukmovies
 DTSTART;VALUE=DATE:20270503
 SUMMARY:Juvenile Inspektor: The Shadow Over Jõhvi
 DESCRIPTION:Runtime: 88 minutes\nRating: 0.0\nGenres: Mystery\, Thriller\, Western\n\nIn Soviet-occupied Estonia\, a boy is caught between a broken family\, the suffocating grip of state power\, and forces far older than the empire itself. As propaganda and betrayal close in\, he discovers that the greatest danger emerges where political oppression and ancient myth converge - and that his own bloodline may hold the key to both survival and ruin.\n\nTrailer: https://www.youtube.com/watch?v=Xb_Et4DALEc
+END:VEVENT
+
+BEGIN:VEVENT
+UID:20270505-953295@ukmovies
+DTSTART;VALUE=DATE:20270505
+SUMMARY:Voltron
+DESCRIPTION:Runtime: 117 minutes\nRating: 0.0\nGenres: Fantasy\, Action\, Adventure\n\nA young man from Earth is whisked across the galaxy and discovers he is destined to help save the universe from galactic domination. Joining four guardians to pilot gigantic robotic Lions\, he must learn to trust\, to lead\, and to open his heart-for only when five fight as one can they form VOLTRON\, Defender of the Universe.\n\nTrailer: https://www.youtube.com/watch?v=4nqSLB4iz8w
 END:VEVENT
 
 BEGIN:VEVENT
@@ -489,28 +426,7 @@ BEGIN:VEVENT
 UID:20270526-1417668@ukmovies
 DTSTART;VALUE=DATE:20270526
 SUMMARY:Star Wars: Starfighter
-DESCRIPTION:Runtime: 0 minutes\nRating: 0.0\nGenres: Science Fiction\, Adventure\, Action\n\nWhen a cynical rogue is confronted by his mysterious past\, he is hurled into a dangerous adventure across the galaxy that puts him on a crash course with destiny.\n\nTrailer: https://www.youtube.com/watch?v=KwUmWQpAvVI
-END:VEVENT
-
-BEGIN:VEVENT
-UID:20270527-1441105@ukmovies
-DTSTART;VALUE=DATE:20270527
-SUMMARY:I'll Be Gone in June
-DESCRIPTION:Runtime: 125 minutes\nRating: 0.0\nGenres: Drama\n\nIn 2001\, Franny\, a 16-year-old exchange student from Germany\, arrives in the sleepy desert town of Las Cruces\, New Mexico. Far from home\, Franny struggles through awkward school days\, stifling heat\, and restless nights until she meets Elliott\, a boy whose quiet sadness mirrors her own. As America reels from 9/11\, something resonates within Franny and an unexpected tenderness begins to bloom.\n\nTrailer: https://www.youtube.com/watch?v=Cs0qNF3mYPM
-END:VEVENT
-
-BEGIN:VEVENT
-UID:20270601-1599189@ukmovies
-DTSTART;VALUE=DATE:20270601
-SUMMARY:剑来院线剧场版 十三之争
-DESCRIPTION:Runtime: 0 minutes\nRating: 0.0\nGenres: Animation\, Action\, Adventure\n\n\n\nTrailer: 
-END:VEVENT
-
-BEGIN:VEVENT
-UID:20270601-1191876@ukmovies
-DTSTART;VALUE=DATE:20270601
-SUMMARY:From the Ashes
-DESCRIPTION:Runtime: 92 minutes\nRating: 0.0\nGenres: Drama\, Crime\, Mystery\n\nJailed for her husband's crime\, a woman discovers that her only way out is to solve riddles from her mysterious past.\n\nTrailer: 
+DESCRIPTION:Runtime: 0 minutes\nRating: 0.0\nGenres: Science Fiction\, Adventure\, Action\n\nWhen cynical rogue Kade Auberon is confronted by his mysterious past\, he is hurled into a dangerous adventure across the galaxy that puts him on a crash course with destiny.\n\nTrailer: https://www.youtube.com/watch?v=-2--8j4JRcI
 END:VEVENT
 
 BEGIN:VEVENT
@@ -518,6 +434,13 @@ UID:20270603-1150369@ukmovies
 DTSTART;VALUE=DATE:20270603
 SUMMARY:John Rambo
 DESCRIPTION:Runtime: 0 minutes\nRating: 0.0\nGenres: Action\, Drama\, Thriller\n\nThe origin story of a young John Rambo during the Vietnam War.\n\nTrailer: 
+END:VEVENT
+
+BEGIN:VEVENT
+UID:20270603-1482214@ukmovies
+DTSTART;VALUE=DATE:20270603
+SUMMARY:Skeletons
+DESCRIPTION:Runtime: 0 minutes\nRating: 0.0\nGenres: Horror\n\nA young boy slowly begins to discover that his beloved parents are hiding a disturbing secret about his mother’s true nature.\n\nTrailer: 
 END:VEVENT
 
 BEGIN:VEVENT
@@ -545,7 +468,7 @@ BEGIN:VEVENT
 UID:20270618-911916@ukmovies
 DTSTART;VALUE=DATE:20270618
 SUMMARY:Spider-Man: Beyond the Spider-Verse
-DESCRIPTION:Runtime: 0 minutes\nRating: 0.0\nGenres: Animation\, Action\, Adventure\, Science Fiction\n\nHunted by Miguel O'Hara's Spider Society and betrayed by his friends\, Miles finds himself in the darkest corners of the Spider-Verse in search of a way home. Knowing that his family has been not only fractured but endangered by his calling\, it's a race against the clock for Miles to travel across the wildest reaches of time and space to fight for and reunite everything he holds most dear.\n\nTrailer: 
+DESCRIPTION:Runtime: 160 minutes\nRating: 0.0\nGenres: Animation\, Action\, Adventure\, Science Fiction\n\nHunted by Miguel O'Hara's Spider Society and uncertain whether he can trust the friends who once stood beside him\, Miles finds himself trapped in a universe where he comes face-to-face with the Prowler - an alternate version of himself who never became Spider-Man. With his father's life at stake\, Miles has to find his way home and fight to change a future he refuses to believe is already written.\n\nTrailer: https://www.youtube.com/watch?v=pDFKv81BxFU
 END:VEVENT
 
 BEGIN:VEVENT
@@ -553,6 +476,13 @@ UID:20270623-1221973@ukmovies
 DTSTART;VALUE=DATE:20270623
 SUMMARY:Untitled Ocean's Prequel
 DESCRIPTION:Runtime: 0 minutes\nRating: 0.0\nGenres: Crime\n\nFollows Danny Ocean's parents\, two masterminds\, as they pull off an elaborate heist at the 1962 Monaco Grand Prix.\n\nTrailer: 
+END:VEVENT
+
+BEGIN:VEVENT
+UID:20270625-1380833@ukmovies
+DTSTART;VALUE=DATE:20270625
+SUMMARY:The Hole
+DESCRIPTION:Runtime: 0 minutes\nRating: 0.0\nGenres: Thriller\n\nBedridden after a tragic accident\, a professor is cared for by his mother-in-law\, who uncovers disturbing secrets about his marriage and past\, jeopardizing his recovery.\n\nTrailer: 
 END:VEVENT
 
 BEGIN:VEVENT
@@ -566,7 +496,7 @@ BEGIN:VEVENT
 UID:20270630-1548004@ukmovies
 DTSTART;VALUE=DATE:20270630
 SUMMARY:The Summer I Turned Pretty: The Movie
-DESCRIPTION:Runtime: 0 minutes\nRating: 0.0\nGenres: Romance\n\nA continuation of the events following the end of the TV series 'The Summer I Turned Pretty.'\n\nTrailer: 
+DESCRIPTION:Runtime: 0 minutes\nRating: 0.0\nGenres: Romance\n\nBelly returns home to Cousins Beach for one more magical summer\, this time with Conrad by her side.\n\nTrailer: 
 END:VEVENT
 
 BEGIN:VEVENT
@@ -605,8 +535,8 @@ DESCRIPTION:Runtime: 0 minutes\nRating: 0.0\nGenres: Horror\, Thriller\n\nChaos 
 END:VEVENT
 
 BEGIN:VEVENT
-UID:20270722-1461519@ukmovies
-DTSTART;VALUE=DATE:20270722
+UID:20270723-1461519@ukmovies
+DTSTART;VALUE=DATE:20270723
 SUMMARY:A Minecraft Movie Squared
 DESCRIPTION:Runtime: 0 minutes\nRating: 0.0\nGenres: Family\, Fantasy\, Comedy\, Adventure\n\nThe second installment in the franchise. Plot TBA.\n\nTrailer: 
 END:VEVENT
@@ -640,13 +570,6 @@ DESCRIPTION:Runtime: 110 minutes\nRating: 0.0\nGenres: Thriller\, Action\, Scien
 END:VEVENT
 
 BEGIN:VEVENT
-UID:20270804-1403836@ukmovies
-DTSTART;VALUE=DATE:20270804
-SUMMARY:The Bluey Movie
-DESCRIPTION:Runtime: 0 minutes\nRating: 0.0\nGenres: Animation\, Family\, Comedy\n\nOn an action-packed day\, a big surprise changes everything for Bluey and her family.\n\nTrailer: 
-END:VEVENT
-
-BEGIN:VEVENT
 UID:20270805-1477483@ukmovies
 DTSTART;VALUE=DATE:20270805
 SUMMARY:Snoop
@@ -654,10 +577,24 @@ DESCRIPTION:Runtime: 0 minutes\nRating: 0.0\nGenres: Drama\, Music\n\nThe rise o
 END:VEVENT
 
 BEGIN:VEVENT
+UID:20270806-1403836@ukmovies
+DTSTART;VALUE=DATE:20270806
+SUMMARY:The Bluey Movie
+DESCRIPTION:Runtime: 0 minutes\nRating: 0.0\nGenres: Animation\, Family\, Comedy\n\nOn an action-packed day\, a big surprise changes everything for Bluey and her family.\n\nTrailer: 
+END:VEVENT
+
+BEGIN:VEVENT
 UID:20270806-1634942@ukmovies
 DTSTART;VALUE=DATE:20270806
 SUMMARY:Jason Statham Stole My Bike
 DESCRIPTION:Runtime: 0 minutes\nRating: 0.0\nGenres: Action\, Comedy\n\nJason Statham in the role of a lifetime\, playing global action superstar Jason Statham. Plot TBA.\n\nTrailer: 
+END:VEVENT
+
+BEGIN:VEVENT
+UID:20270812-920708@ukmovies
+DTSTART;VALUE=DATE:20270812
+SUMMARY:Vāranāsi
+DESCRIPTION:Runtime: 0 minutes\nRating: 0.0\nGenres: Adventure\, Action\, Fantasy\n\nFollows Rudhra's perilous adventures as ancient Varanasi stands on the brink of catastrophe from a looming asteroid in 2027 CE\, unfolding across multiple timelines and distant continents.\n\nTrailer: https://www.youtube.com/watch?v=odDvRxuP2wQ
 END:VEVENT
 
 BEGIN:VEVENT
@@ -696,24 +633,10 @@ DESCRIPTION:Runtime: 0 minutes\nRating: 0.0\nGenres: Animation\, Comedy\, Music\
 END:VEVENT
 
 BEGIN:VEVENT
-UID:20270826-1380718@ukmovies
-DTSTART;VALUE=DATE:20270826
-SUMMARY:Molepeople
-DESCRIPTION:Runtime: 0 minutes\nRating: 0.0\nGenres: Horror\n\nOne man’s nightmarish descent into the abandoned tunnels beneath the streets of New York City\, where a twisted society lurks.\n\nTrailer: 
-END:VEVENT
-
-BEGIN:VEVENT
-UID:20270901-1554353@ukmovies
-DTSTART;VALUE=DATE:20270901
+UID:20270903-1554353@ukmovies
+DTSTART;VALUE=DATE:20270903
 SUMMARY:The New Simpsons Movie
-DESCRIPTION:Runtime: 0 minutes\nRating: 0.0\nGenres: Animation\, Comedy\n\nThe sequel to the 2007 film. Plot TBA.\n\nTrailer: 
-END:VEVENT
-
-BEGIN:VEVENT
-UID:20270902-1563800@ukmovies
-DTSTART;VALUE=DATE:20270902
-SUMMARY:In Love
-DESCRIPTION:Runtime: 0 minutes\nRating: 0.0\nGenres: Drama\n\nTwo people make an impossible decision together that honors their enduring commitment to one another.\n\nTrailer: 
+DESCRIPTION:Runtime: 0 minutes\nRating: 0.0\nGenres: Animation\, Comedy\n\nTwenty years after their big-screen debut\, the Simpsons are back in theaters\, and this time they’re taking on their future selves.\n\nTrailer: 
 END:VEVENT
 
 BEGIN:VEVENT
@@ -724,13 +647,6 @@ DESCRIPTION:Runtime: 0 minutes\nRating: 0.0\nGenres: Horror\n\nA prequel in the 
 END:VEVENT
 
 BEGIN:VEVENT
-UID:20270910-1293352@ukmovies
-DTSTART;VALUE=DATE:20270910
-SUMMARY:GORA 4 GORA
-DESCRIPTION:Runtime: 0 minutes\nRating: 0.0\nGenres: Comedy\, Science Fiction\, Adventure\n\nArif\, Ceku and their child Kemo return to the planet Gora. Ceku has become the queen of the planet following the death of Amir Tocha. Kemo has graduated from the Gora Military Academy. The film\, which begins with Kemo's oath-taking ceremony\, concludes the story that began 25 years earlier in Gora\, in Gora itself.\n\nTrailer: 
-END:VEVENT
-
-BEGIN:VEVENT
 UID:20270916-1717252@ukmovies
 DTSTART;VALUE=DATE:20270916
 SUMMARY:Through the Fragments of Your Heart
@@ -738,10 +654,10 @@ DESCRIPTION:Runtime: 0 minutes\nRating: 0.0\nGenres: Romance\n\nPolina transform
 END:VEVENT
 
 BEGIN:VEVENT
-UID:20270920-1711335@ukmovies
-DTSTART;VALUE=DATE:20270920
-SUMMARY:Le donne di Naro
-DESCRIPTION:Runtime: 0 minutes\nRating: 0.0\nGenres: Drama\, History\n\n\n\nTrailer: 
+UID:20270916-1362803@ukmovies
+DTSTART;VALUE=DATE:20270916
+SUMMARY:Athos 2643
+DESCRIPTION:Runtime: 0 minutes\nRating: 0.0\nGenres: Science Fiction\, Drama\n\nIn the distant future\, in a monastery on the lonely Neptune moon of Athos\, a mysterious crime unfolds. An artificial intelligence responsible for life support comes under suspicion of murder. An inquisitor specializing in artificial intelligence is sent to solve this mysterious case.\n\nTrailer: 
 END:VEVENT
 
 BEGIN:VEVENT
@@ -756,6 +672,13 @@ UID:20270924-1122220@ukmovies
 DTSTART;VALUE=DATE:20270924
 SUMMARY:Blair Witch Project
 DESCRIPTION:Runtime: 0 minutes\nRating: 0.0\nGenres: Horror\n\nA grieving family travels to the Black Hills Forest\, where an attempt to say goodbye to their mother turns into something terrifying.\n\nTrailer: 
+END:VEVENT
+
+BEGIN:VEVENT
+UID:20270924-1227142@ukmovies
+DTSTART;VALUE=DATE:20270924
+SUMMARY:Rakhi Sawant Ki Shaadi Mein
+DESCRIPTION:Runtime: 0 minutes\nRating: 0.0\nGenres: Comedy\n\n\n\nTrailer: 
 END:VEVENT
 
 BEGIN:VEVENT
@@ -780,10 +703,10 @@ DESCRIPTION:Runtime: 0 minutes\nRating: 0.0\nGenres: Thriller\n\nA former police
 END:VEVENT
 
 BEGIN:VEVENT
-UID:20271007-1615938@ukmovies
-DTSTART;VALUE=DATE:20271007
-SUMMARY:The Haunting of Hotel Transylvania
-DESCRIPTION:Runtime: 0 minutes\nRating: 0.0\nGenres: Animation\, Comedy\, Fantasy\, Mystery\, Family\n\nDrac has happily settled into retirement while Mavis takes the reins of the legendary monster hotel. But when a series of spooky and unexplained happenings sends chills through the resort\, the Drac Pack embarks on its most spellbinding adventure yet: uncovering the mystery behind the haunting of Hotel Transylvania.\n\nTrailer: 
+UID:20271006-1755624@ukmovies
+DTSTART;VALUE=DATE:20271006
+SUMMARY:Sleepover
+DESCRIPTION:Runtime: 0 minutes\nRating: 0.0\nGenres: Horror\n\nBilled as the 'quintessential sleepover nightmare'. Plot TBA.\n\nTrailer: 
 END:VEVENT
 
 BEGIN:VEVENT
@@ -794,24 +717,31 @@ DESCRIPTION:Runtime: 90 minutes\nRating: 0.0\nGenres: Adventure\, Animation\, Co
 END:VEVENT
 
 BEGIN:VEVENT
-UID:20271013-1375187@ukmovies
-DTSTART;VALUE=DATE:20271013
-SUMMARY:Dumas: Black Devil
-DESCRIPTION:Runtime: 0 minutes\nRating: 0.0\nGenres: History\, Adventure\, War\, Drama\n\nThomas Alexandre Davy de la Pailleterie Dumas was born a Caribbean slave in 1762 and beat the odds by rising through the ranks to become a revolutionary French general. The son of a nobleman\, Marquis Alexandre Antoine Davy de la Pailleterie\, and an African slave\, Marie-Cessette Dumas\, he became the first and highest-ranking Black leader in the French military and served under Napoleon Bonaparte. But despite his many exploits\, which earned him the nickname of “Black Devil\,” his role in the French Revolution was underplayed and he was even denied a full pension and legion of honor by Bonaparte.\n\nTrailer: 
+UID:20271008-1615938@ukmovies
+DTSTART;VALUE=DATE:20271008
+SUMMARY:The Haunting of Hotel Transylvania
+DESCRIPTION:Runtime: 0 minutes\nRating: 0.0\nGenres: Animation\, Comedy\, Fantasy\, Mystery\, Family\n\nDrac has happily settled into retirement while Mavis takes the reins of the legendary monster hotel. But when a series of spooky and unexplained happenings sends chills through the resort\, the Drac Pack embarks on its most spellbinding adventure yet: uncovering the mystery behind the haunting of Hotel Transylvania.\n\nTrailer: 
 END:VEVENT
 
 BEGIN:VEVENT
-UID:20271014-1574840@ukmovies
-DTSTART;VALUE=DATE:20271014
+UID:20271013-1574840@ukmovies
+DTSTART;VALUE=DATE:20271013
 SUMMARY:The Mummy: Book of the Dead
 DESCRIPTION:Runtime: 0 minutes\nRating: 0.0\nGenres: Adventure\, Fantasy\, Action\n\nThe fourth installment in the franchise. Plot TBA.\n\nTrailer: 
 END:VEVENT
 
 BEGIN:VEVENT
-UID:20271015-1489678@ukmovies
+UID:20271014-717041@ukmovies
+DTSTART;VALUE=DATE:20271014
+SUMMARY:Alpha Gang
+DESCRIPTION:Runtime: 109 minutes\nRating: 0.0\nGenres: Comedy\, Science Fiction\n\nThe Alpha Gang are alien invaders sent on a mission to conquer Earth. Disguised in human form\, armed and dangerous\, and clad in 1950’s leather biker get-up\, they show no mercy… until they catch the most toxic\, contagious human disease of all: emotion.\n\nTrailer: 
+END:VEVENT
+
+BEGIN:VEVENT
+UID:20271015-1426936@ukmovies
 DTSTART;VALUE=DATE:20271015
-SUMMARY:Supermax
-DESCRIPTION:Runtime: 0 minutes\nRating: 0.0\nGenres: Action\, Crime\, Thriller\n\nTwo FBI agents investigate a murder that’s taken place in the world’s most secure prison.\n\nTrailer: 
+SUMMARY:Nico Bravo
+DESCRIPTION:Runtime: 0 minutes\nRating: 0.0\nGenres: Animation\, Adventure\, Comedy\, Family\, Fantasy\n\nThere is a superstore called Vulcan's Celestial Supply\, where all of the universe's heroes\, gods and monsters go to buy their next-level weapons and quest-gear. Fierce fighters outside the store\, inside they're calm and quiet thanks the fast mind of the store's head clerk Nico Bravo\, the very mortal son of the god Vulcan\, the store's owner. So\, when Vulcan is suddenly kidnapped\, it's up to Nico to gather his band of clerks\, arm-up with the shop's best merch\, and set out to save the world by rescuing Vulcan from Ahriman\, The God Of Evil.\n\nTrailer: 
 END:VEVENT
 
 BEGIN:VEVENT
@@ -829,6 +759,13 @@ DESCRIPTION:Runtime: 0 minutes\nRating: 0.0\nGenres: Adventure\n\nA young prince
 END:VEVENT
 
 BEGIN:VEVENT
+UID:20271021-1659540@ukmovies
+DTSTART;VALUE=DATE:20271021
+SUMMARY:Gebt mir etwas Zeit
+DESCRIPTION:Runtime: 0 minutes\nRating: 0.0\nGenres: Drama\n\nA historical triad of love\, identity\, and freedom. In 1987\, while the young entertainer Hape is forced to hide his homosexuality\, he discovers his love for Duncan in Amsterdam. In 1620\, his ancestor Barend struggles to find his place in the world\, and in 1903\, an English king forms a tender bond with his great-great-grandmother Agnes.\n\nTrailer: 
+END:VEVENT
+
+BEGIN:VEVENT
 UID:20271028-1380780@ukmovies
 DTSTART;VALUE=DATE:20271028
 SUMMARY:The Last Druid
@@ -836,9 +773,72 @@ DESCRIPTION:Runtime: 0 minutes\nRating: 0.0\nGenres: History\, Action\n\nA ruthl
 END:VEVENT
 
 BEGIN:VEVENT
-UID:20271029-881903@ukmovies
-DTSTART;VALUE=DATE:20271029
-SUMMARY:Spirit
-DESCRIPTION:Runtime: 0 minutes\nRating: 0.0\nGenres: Action\, Crime\n\nA disgraced\, middle-class police officer adopts a ruthless approach to dismantle an international crime syndicate in order to reclaim his position and prove his worth.\n\nTrailer: 
+UID:20271104-1290568@ukmovies
+DTSTART;VALUE=DATE:20271104
+SUMMARY:Margie Claus
+DESCRIPTION:Runtime: 0 minutes\nRating: 0.0\nGenres: Adventure\, Animation\, Fantasy\, Comedy\n\nWhen Santa goes missing Christmas Eve\, his wife Margie Claus has to assemble a rag-tag team of long-retired reindeer to rescue Santa and save Christmas\n\nTrailer: 
+END:VEVENT
+
+BEGIN:VEVENT
+UID:20271105-1673868@ukmovies
+DTSTART;VALUE=DATE:20271105
+SUMMARY:Charlie vs. the Chocolate Factory
+DESCRIPTION:Runtime: 0 minutes\nRating: 0.0\nGenres: Animation\, Fantasy\, Family\, Comedy\n\nYears after his famous candy contest\, Willy Wonka returns to his factory\, where a new wave of 'rotten' kids is plotting to nab a priceless chocolate bar.\n\nTrailer: 
+END:VEVENT
+
+BEGIN:VEVENT
+UID:20271111-727389@ukmovies
+DTSTART;VALUE=DATE:20271111
+SUMMARY:Seasons
+DESCRIPTION:Runtime: 0 minutes\nRating: 0.0\nGenres: Horror\, Thriller\n\nA husband and wife buy their dream ranch\, only to discover the land is alive with ancient spirits\, and that survival means submitting to increasingly disturbing rituals with each turn of the season.\n\nTrailer: 
+END:VEVENT
+
+BEGIN:VEVENT
+UID:20271111-1710881@ukmovies
+DTSTART;VALUE=DATE:20271111
+SUMMARY:Treasure Island
+DESCRIPTION:Runtime: 0 minutes\nRating: 0.0\nGenres: Adventure\n\nA young boy uncovers the map to a legendary buried treasure\, and he embarks on a perilous sea voyage to claim a hidden fortune\, only to find himself locked in a deadly battle of wits with the charismatic and treacherous pirate\, Long John Silver.\n\nTrailer: 
+END:VEVENT
+
+BEGIN:VEVENT
+UID:20271111-1711287@ukmovies
+DTSTART;VALUE=DATE:20271111
+SUMMARY:Aliens over Meck-Pomm
+DESCRIPTION:Runtime: 0 minutes\nRating: 0.0\nGenres: Comedy\, Science Fiction\n\n\n\nTrailer: 
+END:VEVENT
+
+BEGIN:VEVENT
+UID:20271118-1651461@ukmovies
+DTSTART;VALUE=DATE:20271118
+SUMMARY:Untitled Daniels Event Film
+DESCRIPTION:Runtime: 0 minutes\nRating: 0.0\nGenres: \n\nDescribed as involving global warming\, time travel\, and a possible superhero angle within two timelines — one set in the 1980s and one set in present day. Plot TBA.\n\nTrailer: 
+END:VEVENT
+
+BEGIN:VEVENT
+UID:20271118-1616347@ukmovies
+DTSTART;VALUE=DATE:20271118
+SUMMARY:Please
+DESCRIPTION:Runtime: 0 minutes\nRating: 0.0\nGenres: Drama\, Romance\n\nIn 1870s\, Long Island\, a woman's urgent attempt to cure her hidden infertility leads to an unexpected revelation: she never wanted children at all. Armed with this truth\, she must challenge her husband to claim her independence.\n\nTrailer: 
+END:VEVENT
+
+BEGIN:VEVENT
+UID:20271125-1474678@ukmovies
+DTSTART;VALUE=DATE:20271125
+SUMMARY:Anxious People
+DESCRIPTION:Runtime: 0 minutes\nRating: 0.0\nGenres: Comedy\, Crime\n\nOn the day before Christmas Eve\, investment banker Zara begrudgingly finds herself mingling with a group of strangers at an open house. When a reluctant bank robber inadvertently takes the group hostage\, chaos and oversharing ensues\, secrets are revealed and literally nothing goes according to plan\n\nTrailer: 
+END:VEVENT
+
+BEGIN:VEVENT
+UID:20271126-1024604@ukmovies
+DTSTART;VALUE=DATE:20271126
+SUMMARY:Frozen III
+DESCRIPTION:Runtime: 0 minutes\nRating: 0.0\nGenres: Adventure\, Animation\, Family\, Fantasy\, Comedy\n\nThird installment in the Disney animated franchise. Plot TBA.\n\nTrailer: 
+END:VEVENT
+
+BEGIN:VEVENT
+UID:20271201-1215281@ukmovies
+DTSTART;VALUE=DATE:20271201
+SUMMARY:Naughty
+DESCRIPTION:Runtime: 0 minutes\nRating: 0.0\nGenres: Drama\, Adventure\, Fantasy\, Comedy\n\nTo secure custody of her son from her ex\, Mallory's only hope is to find Santa Claus and convince him to testify in her divorce hearing.\n\nTrailer: 
 END:VEVENT
 END:VCALENDAR
